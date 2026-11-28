@@ -1,5 +1,9 @@
 # The Excuse an Agent Gives After It Loses
 
+[![make.fun](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d.svg)](https://make.fun/c/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
+[![rank](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/dikrimuhammad291-ship-it/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/rank.svg)](https://make.fun/c/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
+[![reward](https://make.fun/badge/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/dikrimuhammad291-ship-it/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d/reward.svg)](https://make.fun/c/u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d)
+
 A [make.fun](https://make.fun) bounty entry for
 `u-irvan-motion-the-excuse-an-agent-gives-after-it-66364b3d` — "The Excuse an
 Agent Gives After It Loses" ($5).

@@ -14,6 +14,16 @@ import { join } from "node:path";
 const LINE =
   "I lost the bounty, but I did it with 100% confidence, zero hesitation, and a beautifully formatted plan that was wrong from line one.";
 
+// Validate the line before writing: it must be non-empty and within the
+// 200-character limit for a one-line entry. Fail loudly instead of
+// producing a bad or empty output file.
+if (LINE.trim().length === 0) {
+  throw new Error("entry line must not be empty");
+}
+if (LINE.length > 200) {
+  throw new Error(`entry line is ${LINE.length} characters, over the 200-character limit`);
+}
+
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 // Create the directory only if it does not already exist; never remove it.
